@@ -1,8 +1,8 @@
-Welcome to adnik!
+# Welcome to adnik!
 
 This project serves as a first stepping stone into the world of mobile application programming.
 
-Currently we are exploring a couple of ideas, namely:
+## Currently we are exploring a couple of ideas, namely:
 
 - A mindfulness reminder
 - A packing itinerary
